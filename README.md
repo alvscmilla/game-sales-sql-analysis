@@ -1,15 +1,14 @@
-# game-sales-sql-analysis
-Projeto de análise de dados de jogos e vendas utilizando banco de dados relacional, SQL e MySQL
+# 🎮 Análise de Dados de Jogos de 2025 com SQL
 
-# 🎮 Análise de Dados de Jogos com SQL
+Projeto desenvolvido para praticar SQL e modelagem de banco de dados utilizando informações relacionadas a jogos, plataformas e vendas.
 
-Projeto desenvolvido para praticar **SQL e banco de dados relacionais**, utilizando dados de jogos, plataformas e vendas.
+O projeto aborda a criação e consulta de um banco de dados relacional, permitindo analisar diferentes aspectos dos jogos, como plataformas disponíveis, gêneros, scores e quantidade de vendas.
 
 ## 💡 Problema
 
-Informações sobre jogos, plataformas e vendas podem estar distribuídas em diferentes fontes, dificultando a organização, consulta e comparação desses dados.
+Dados sobre jogos podem envolver diferentes informações, como características dos títulos, plataformas disponíveis e registros de vendas. Quando essas informações não estão devidamente estruturadas e relacionadas, torna-se mais difícil realizar consultas e extrair informações relevantes.
 
-O projeto propõe a criação de um **banco de dados relacional em MySQL** capaz de centralizar essas informações e permitir análises por meio de consultas SQL.
+Este projeto propõe uma estrutura de **banco de dados relacional em MySQL** para organizar essas informações e facilitar sua análise, demonstrando como a **modelagem de dados e consultas SQL podem transformar dados estruturados em informações úteis para análise e tomada de decisão**.
 
 ## 📊 Dados e Score
 
@@ -41,3 +40,5 @@ Desenvolver conhecimentos em **modelagem de dados, relacionamentos entre tabelas
 ---
 
 **Projeto acadêmico — Ciência da Computação**
+
+
